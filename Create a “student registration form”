@@ -1,0 +1,172 @@
+Part 1
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 30px;
+}
+form {
+width: 400px;
+padding: 50px;
+border: 2px solid #333;
+border-radius: 10px;
+}
+label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+}
+input, select, text area {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+}
+.gender, .hobbies {
+width: auto;
+}
+button, input[type="submit"], input[type="reset"] {
+width: 48%;
+padding: 10px;
+margin-top: 15px;
+}
+</style>
+</head>
+<body>
+
+
+<h1>Kismatsingh Rao 202307030014</h1>
+<h2>Student Registration Form</h2>
+<form action="#" method="post">
+<!-- Full Name -->
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name"
+required><br>
+<!-- Email -->
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+<!-- Password -->
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" minlength="6" required><br>
+<!-- Phone -->
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit
+number"><br>
+<!-- Gender -->
+<label>Gender:</label>
+<input type="radio" class="gender" name="gender" value="Male"> Male
+<input type="radio" class="gender" name="gender" value="Female"> Female
+<input type="radio" class="gender" name="gender" value="Other"> Other
+<!-- Date of Birth -->
+<br><label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob" required><br>
+<!-- Course Selection -->
+<label for="course">Select Course:</label>
+<select id="course" name="course" required>
+<option value="">--Select--</option>
+<option value="B.Tech">B.Tech</option>
+<option value="BCA">BCA</option>
+<option value="BBA">BBA</option>
+<option value="MBA">MBA</option>
+</select><br>
+<!-- Hobbies -->
+<label>Hobbies:</label>
+<input type="checkbox" class="hobbies" name="hobby1" value="Reading"> Reading
+<input type="checkbox" class="hobbies" name="hobby2" value="Sports"> Sports
+<input type="checkbox" class="hobbies" name="hobby3" value="Music"> Music<br>
+<!-- Upload Photo -->
+<label for="photo">Upload Photo:</label>
+<input type="file" id="photo" name="photo" accept="image/*"><br>
+<!-- Address -->
+
+<label for="address">Address:</label>
+<textarea id="address" name="address" rows="3" placeholder="Enter your
+address"></textarea><br>
+<!-- Submit & Reset -->
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+</form>
+</body>
+</html>
+
+Part 2:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+</head>
+<body>
+<h1>KISMATSINGH RAO 202307030014</h1>
+
+<form action="#" method="post">
+<h2>Student Registration Form</h2>
+<!-- Name -->
+<label>Name:</label><br>
+<input type="text" name="name" required><br><br>
+<!-- Email -->
+<label>E-mail ID:</label><br>
+<input type="email" name="email" required><br><br>
+<!-- Phone -->
+<label>Phone Number:</label><br>
+<input type="text" name="phone" pattern="[0-9]{10}" required>
+<small>Enter 10 digit number</small><br><br>
+<!-- Gender -->
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other<br><br>
+<!-- Date of Birth -->
+<label>Date of Birth:</label><br>
+<select name="day" required>
+<option value="">Day</option>
+<option>1</option><option>2</option><option>3</option>
+<option>4</option><option>5</option><option>6</option>
+<option>7</option><option>8</option><option>9</option>
+
+<option>10</option><option>11</option><option>12</option>
+<option>13</option><option>14</option><option>15</option>
+<option>16</option><option>17</option><option>18</option>
+<option>19</option><option>20</option><option>21</option>
+<option>22</option><option>23</option><option>24</option>
+<option>25</option><option>26</option><option>27</option>
+<option>28</option><option>29</option><option>30</option>
+<option>31</option>
+</select>
+<select name="month" required>
+<option value="">Month</option>
+<option>January</option><option>February</option>
+<option>March</option><option>April</option>
+<option>May</option><option>June</option>
+<option>July</option><option>August</option>
+<option>September</option><option>October</option>
+<option>November</option><option>December</option>
+</select>
+<select name="year" required>
+<option value="">Year</option>
+<option>2000</option><option>2001</option><option>2002</option>
+<option>2003</option><option>2004</option><option>2005</option>
+<option>2006</option><option>2007</option><option>2008</option>
+<option>2009</option><option>2010</option>
+</select><br><br>
+<!-- Languages Known -->
+<label>Languages Known:</label><br>
+<input type="checkbox" name="language" value="English"> English
+<input type="checkbox" name="language" value="Hindi"> Hindi<br><br>
+<!-- Address -->
+<label>Address:</label><br>
+<textarea name="address" rows="4" cols="30" required></textarea><br><br>
+<!-- Subjects -->
+<label>Subjects:</label><br>
+<input type="radio" name="subject" value="Maths" required> Maths
+<input type="radio" name="subject" value="Science"> Science
+<input type="radio" name="subject" value="Computer"> Computer<br><br>
+<!-- Submit -->
+<input type="submit" value="Submit">
+
+</form>
+</body>
+</html>
